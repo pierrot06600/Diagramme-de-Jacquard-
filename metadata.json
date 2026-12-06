@@ -1,0 +1,8 @@
+{
+  "name": "Remix Maille \u0026 Diagramme — Studio Jacquard",
+  "description": "Transformez n\u0027importe quelle image en diagramme de jacquard tricot prêt à être tricoté avec grille numérotée, gestion des couleurs, symboles et export PNG/PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
